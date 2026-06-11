@@ -9,7 +9,7 @@ node  = "26.8.1"
 
 # Install cargo via rustup:
 # curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-"cargo:bacon" = { version = "3.25.0", locked = true, features = "clipboard sound" }
+# "cargo:bacon" = { version = "3.25.0", locked = true, features = "clipboard sound" }
 "cargo:stylua" = "2.5.2"
 # requires clang install: `sudo apt install clang`
 "cargo:tree-sitter-cli" = { version = "0.26.13", locked = true }
