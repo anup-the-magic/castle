@@ -1,15 +1,15 @@
 [tools]
-usage = "latest"
-fd    = "latest"
-fzf   = "latest"
-jq    = "latest"
-gron  = "latest"
-rg    = "latest"
-node  = "latest"
+usage = "6.4.1"
+fd    = "10.5.0"
+fzf   = "0.74.3"
+jq    = "1.8.2"
+gron  = "0.7.1"
+rg    = "15.2.0"
+node  = "26.8.1"
 
 # Install cargo via rustup:
 # curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-"cargo:bacon" = { version = "latest", locked = true, features = "clipboard sound" }
-"cargo:stylua" = "latest"
+"cargo:bacon" = { version = "3.25.0", locked = true, features = "clipboard sound" }
+"cargo:stylua" = "2.5.2"
 # requires clang install: `sudo apt install clang`
-"cargo:tree-sitter-cli" = { version = "latest", locked = true }
+"cargo:tree-sitter-cli" = { version = "0.26.13", locked = true }
