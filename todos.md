@@ -1,0 +1,3 @@
+- add mise (on laptop)
+- add bacon (rust)
+- persisting SSH agent for default zsh session, without breaking work?
